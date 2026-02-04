@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Pizzaria do Jônatas</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #fff3e0;
+            color: #333;
+        }
+
+        header {
+            background-color: #b71c1c;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 38px;
+        }
+
+        nav {
+            background-color: #d32f2f;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .banner {
+            background-image: url("https://images.unsplash.com/photo-1601924582975-7aa8d6d1dbe5");
+            background-size: cover;
+            background-position: center;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 2px 2px 5px black;
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .cardapio {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .pizza {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            padding: 15px;
+        }
+
+        .pizza img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .pizza h3 {
+            margin: 10px 0 5px;
+        }
+
+        .pizza p {
+            margin: 5px 0;
+        }
+
+        .contato {
+            background-color: #fbe9e7;
+            padding: 30px;
+        }
+
+        footer {
+            background-color: #b71c1c;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .whatsapp {
+            background-color: #25d366;
+            color: white;
+            padding: 15px 25px;
+            display: inline-block;
+            margin-top: 15px;
+            border-radius: 30px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .whatsapp:hover {
+            background-color: #1ebe5d;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Pizzaria do Jônatas</h1>
+    <p>Sabor que conquista 🍕</p>
+</header>
+
+<nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#cardapio">Cardápio</a>
+    <a href="#contato">Contato</a>
+</nav>
+
+<div class="banner">
+    As melhores pizzas da cidade
+</div>
+
+<section id="sobre">
+    <h2>Sobre a Pizzaria</h2>
+    <p>
+        A <strong>Pizzaria do Jônatas</strong> oferece pizzas artesanais, feitas com ingredientes
+        selecionados e muito amor. Nosso objetivo é levar qualidade e sabor até você!
+    </p>
+    <p><strong>📍 Endereço:</strong> Rua Santa Luzia Nº 123</p>
+</section>
+
+<section id="cardapio">
+    <h2>🍕 Nosso Cardápio</h2>
+
+    <div class="cardapio">
+        <div class="pizza">
+            <img src="https://images.unsplash.com/photo-1601924638867-3ec62f1f1d5d" alt="Pizza Calabresa">
+            <h3>Calabresa</h3>
+            <p>Calabresa, cebola e queijo</p>
+            <p><strong>R$ 35,00</strong></p>
+        </div>
+
+        <div class="pizza">
+            <img src="https://images.unsplash.com/photo-1548365328-8b8d637f87cc" alt="Pizza Mussarela">
+            <h3>Mussarela</h3>
+            <p>Queijo, tomate e orégano</p>
+            <p><strong>R$ 32,00</strong></p>
+        </div>
+
+        <div class="pizza">
+            <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e" alt="Pizza Portuguesa">
+            <h3>Portuguesa</h3>
+            <p>Presunto, ovo, cebola e azeitona</p>
+            <p><strong>R$ 40,00</strong></p>
+        </div>
+
+        <div class="pizza">
+            <img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65" alt="Pizza Frango com Catupiry">
+            <h3>Frango com Catupiry</h3>
+            <p>Frango desfiado e catupiry</p>
+            <p><strong>R$ 42,00</strong></p>
+        </div>
+    </div>
+</section>
+
+<section id="contato" class="contato">
+    <h2>📞 Faça seu Pedido</h2>
+    <p>Entre em contato pelo WhatsApp e peça sua pizza agora mesmo!</p>
+
+    <a class="whatsapp" 
+       href="https://wa.me/5511982532237" 
+       target="_blank">
+       WhatsApp: (11) 98253-2237
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 - Pizzaria do Jônatas | Rua Santa Luzia Nº 123</p>
+</footer>
+
+</body>
+</html>
+
